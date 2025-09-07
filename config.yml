@@ -1,0 +1,18 @@
+tiles:
+  - prefix: Water
+    weight: 1500
+
+  - prefix: MountainCenter
+    weight: 50
+  - prefix: Mountain
+    weight: 10
+
+  - prefix: GrassCenter
+    weight: 100
+  - prefix: Grass
+    weight: 10
+
+  - prefix: SandCenter
+    weight: 100
+  - prefix: Sand
+    weight: 10

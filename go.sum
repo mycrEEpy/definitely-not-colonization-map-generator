@@ -1,0 +1,12 @@
+github.com/aaronland/go-image v1.3.1 h1:ollqJd4PzIBL5PfNdPg5Ot8bHCHaeKOv55TH6aM1hQk=
+github.com/aaronland/go-image v1.3.1/go.mod h1:bxD6R277IeONev/lL18RSKQ+hF/VQFpsWeFRbk2o0+Y=
+github.com/aaronland/go-roster v1.0.0 h1:FRDGrTqsYySKjWnAhbBGXyeGlI/o5/t9FZYCbUmyQtI=
+github.com/aaronland/go-roster v1.0.0/go.mod h1:KIsYZgrJlAsyb9LsXSCvlqvbcCBVjCSqcQiZx42i9ro=
+github.com/rwcarlsen/goexif v0.0.0-20190401172101-9e8deecbddbd h1:CmH9+J6ZSsIjUK3dcGsnCnO41eRBOnY12zwkn5qVwgc=
+github.com/rwcarlsen/goexif v0.0.0-20190401172101-9e8deecbddbd/go.mod h1:hPqNNc0+uJM6H+SuU8sEs5K5IQeKccPqeSjfgcKGgPk=
+github.com/zfedoran/go-wfc v0.0.9 h1:C1uhB2fDONuYAQuD/V4wLlYorGLx727uPol56OEbs4c=
+github.com/zfedoran/go-wfc v0.0.9/go.mod h1:f4TACsAGDNmZj3Cain4JWVSTg0gMTk0nkKiwAxIrARs=
+gopkg.in/check.v1 v0.0.0-20161208181325-20d25e280405 h1:yhCVgyC4o1eVCa2tZl7eS0r+SDo693bJlVdllGtEeKM=
+gopkg.in/check.v1 v0.0.0-20161208181325-20d25e280405/go.mod h1:Co6ibVJAznAaIkqp8huTwlJQCZ016jof/cbN4VW5Yz0=
+gopkg.in/yaml.v3 v3.0.1 h1:fxVm/GzAzEWqLHuvctI91KS9hhNmmWOoWu0XTYJS7CA=
+gopkg.in/yaml.v3 v3.0.1/go.mod h1:K4uyk7z7BCEPqu6E+C64Yfv1cQ7kz7rIZviUmN+EgEM=
