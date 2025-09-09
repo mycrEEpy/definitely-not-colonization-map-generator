@@ -75,18 +75,26 @@ func main() {
 		}
 	}
 
+	imgMap := make(map[*image.Image]struct{})
+
+	for _, slot := range wave.PossibilitySpace {
+		for _, mod := range slot.Superposition {
+			if _, ok := imgMap[&mod.Image]; ok {
+				continue
+			}
+
+			imgMap[&mod.Image] = struct{}{}
+
+			mod.Image = addBorder(mod.Image, 1)
+		}
+	}
+
 	img := wave.ExportImage()
 
 	err = wfc.SaveImage(*outputDir, img)
 	if err != nil {
 		panic(fmt.Errorf("failed to save image to %s: %w", *outputDir, err))
 	}
-
-	//for _, slot := range wave.PossibilitySpace {
-	//	for _, mod := range slot.Superposition {
-	//		mod.Image = addBorder(mod.Image, 1)
-	//	}
-	//}
 }
 
 func addBorder(img image.Image, borderWidth int) image.Image {
